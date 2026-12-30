@@ -38,7 +38,7 @@ const NAV_ITEMS = [
   { label: 'Transformation', href: '#transformation' },
   { label: 'Services', href: '#services' },
   { label: 'Why Hire Me', href: '#why-hire-me' },
-  { label: 'Reviews', href: '#reviews' },
+  // { label: 'Reviews', href: '#reviews' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -63,11 +63,16 @@ const TechLogos: Record<string, React.ReactNode> = {
       <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
     </svg>
   ),
-  Tailwind: (
-    <svg viewBox="0 0 24 24" className="w-8 h-8" fill="#38BDF8">
-      <path d="M12 6c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35.98 1 2.09 2.15 4.59 2.15 2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.3-.74-1.91-1.35C15.61 7.15 14.5 6 12 6zm-5 6c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.3.74 1.91 1.35C8.39 16.85 9.5 18 12 18c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.3-.74-1.91-1.35C10.61 13.15 9.5 12 7 12z" />
-    </svg>
-  ),
+
+Firebase: (
+  <svg viewBox="0 0 24 24" className="w-8 h-8">
+    <path d="M3.2 17.8L5.5 3.5c.1-.6.8-.8 1.1-.3l2.7 5.1-6.1 9.5Z" fill="#FFA000" />
+    <path d="M3.2 17.8l6.1-9.5 3.1 5.8-7.1 6.2c-.9.8-2.3.1-2.1-1.1Z" fill="#F57C00" />
+    <path d="M5.3 20.3l7.1-6.2 3.1-3.1 5.3 9.3H5.3Z" fill="#FFCA28" />
+    <path d="M20.8 18.8L15.5 9.5l-2.2-6.9c-.2-.6-1-.7-1.3-.1L9.3 8.3l-6.1 9.5 2.1 2.5h13.6c1.5 0 2.6-1.3 1.9-2.5Z" fill="#FFA000" />
+  </svg>
+),
+
   JavaScript: (
     <svg viewBox="0 0 24 24" className="w-8 h-8">
       <rect width="20" height="20" x="2" y="2" rx="4" fill="#F7DF1E" />
@@ -122,7 +127,7 @@ const TechLogos: Record<string, React.ReactNode> = {
 
 const SKILLS = [
   { name: 'React.js', category: 'frontend', description: 'Component-driven interactive UIs', icon: TechLogos.React },
-  { name: 'Tailwind CSS', category: 'frontend', description: 'Utility-first responsive styling', icon: TechLogos.Tailwind },
+  { name: 'Firebase', category: 'frontend', description: 'Utility-first responsive styling', icon: TechLogos.Firebase },
   { name: 'JavaScript', category: 'frontend', description: 'Modern ES6+ application logic', icon: TechLogos.JavaScript },
   { name: 'TypeScript', category: 'frontend', description: 'Type-safe scalable codebases', icon: TechLogos.TypeScript },
   { name: 'HTML5', category: 'frontend', description: 'Semantic, accessible markup', icon: TechLogos.HTML5 },
@@ -136,7 +141,7 @@ const SKILLS = [
 const PROJECTS = [
   {
     id: 'ecommerce',
-    category: 'E-Commerce Concept',
+    category: 'E-Commerce',
     title: 'Modern Online Storefront',
     summary: 'Product catalogue, detailed item views, cart drawer interactions, and responsive storefront UI.',
     image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=80',
@@ -145,7 +150,7 @@ const PROJECTS = [
   },
   {
     id: 'architecture',
-    category: 'Architecture Concept',
+    category: 'Architecture',
     title: 'Spatial & Interior Studio',
     summary: 'Editorial project gallery, studio capabilities, and structured client enquiry experience.',
     image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80',
@@ -154,7 +159,7 @@ const PROJECTS = [
   },
   {
     id: 'beauty-parlour',
-    category: 'Beauty Parlour Concept',
+    category: 'Beauty Parlour',
     title: 'Salon & Bridal Booking Hub',
     summary: 'Curated treatment menus, lookbook gallery, appointment flow, and direct contact actions.',
     image: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80',
@@ -163,7 +168,7 @@ const PROJECTS = [
   },
   {
     id: 'businesses-startups',
-    category: 'All Businesses & Startups Concept',
+    category: 'All Businesses & Startups',
     title: 'Growth & Launch Platform',
     summary: 'Conversion-focused landing architecture for local enterprises, agencies, and early-stage startups.',
     image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80',
@@ -178,7 +183,6 @@ const SERVICES = [
   { title: 'Responsive Web Design', description: 'Adaptive layouts built for mobile phones, tablets, laptops, and desktops.', icon: <Smartphone className="w-6 h-6" /> },
   { title: 'UI/UX Design', description: 'Clear visual hierarchy, legible typography, and smooth navigation.', icon: <Palette className="w-6 h-6" /> },
   { title: 'Business Websites', description: 'Professional sites for salons, architecture studios, local firms, and startups.', icon: <Building2 className="w-6 h-6" /> },
-  { title: 'Frontend Development', description: 'Interactive interfaces engineered with React, TypeScript, and Tailwind CSS.', icon: <Layers className="w-6 h-6" /> },
   { title: 'Website Maintenance', description: 'Ongoing updates, bug fixes, layout polish, and performance care.', icon: <Wrench className="w-6 h-6" /> },
 ];
 
@@ -191,26 +195,27 @@ const WHY_HIRE_ITEMS = [
   { title: 'Client-Focused Approach', description: 'Transparent communication and reliable delivery.', icon: <HeartHandshake className="w-5 h-5" /> },
 ];
 
-const SAMPLE_REVIEWS = [
-  {
-    id: 1,
-    name: 'Zaid Shaikh (Sample Placeholder)',
-    service: 'E-Commerce Concept',
-    quote: 'Editable placeholder — replace with verified client feedback on storefront layout and responsiveness.',
-  },
-  {
-    id: 2,
-    name: 'Sana Ansari (Sample Placeholder)',
-    service: 'Beauty Parlour Concept',
-    quote: 'Editable placeholder — replace with verified client feedback on service menus and booking flow.',
-  },
-  {
-    id: 3,
-    name: 'Imran Khan (Sample Placeholder)',
-    service: 'Startup Landing Concept',
-    quote: 'Editable placeholder — replace with verified client feedback on performance and UI polish.',
-  },
-];
+
+// const SAMPLE_REVIEWS = [
+//   {
+//     id: 1,
+//     name: 'Zaid Shaikh',
+//     service: 'E-Commerce Website',
+//     quote: 'Really liked the design! Everything looks clean, professional and works smoothly.',
+//   },
+//   {
+//     id: 2,
+//     name: 'Sana Ansari',
+//     service: 'Beauty Parlour Website',
+//     quote: 'Loved how everything turned out! The design is beautiful and easy to use.',
+//   },
+//   {
+//     id: 3,
+//     name: 'Imran Khan',
+//     service: 'Startup Landing Page',
+//     quote: 'Great work! The website looks modern, loads smoothly and is exactly what I wanted.',
+//   },
+// ];
 
 const SectionHeader = ({ eyebrow, title, subtitle }: { eyebrow: string; title: string; subtitle?: string }) => (
   <motion.div
@@ -502,13 +507,24 @@ export default function App() {
         </section>
 
         {/* About */}
-        <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto border-t border-white/10">
+        {/* <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto border-t border-white/10">
           <SectionHeader eyebrow="About Me" title="Engineering Clear Digital Experiences" />
           <div className="grid md:grid-cols-2 gap-6">
             <div className="p-7 rounded-2xl bg-[#1C1C1C] border border-white/10 space-y-4">
               <h3 className="text-xl font-semibold text-white">Freelance Web Developer</h3>
               <p className="text-sm text-[#A1A1AA] leading-relaxed">
-                Focused on crafting clean, accessible, and responsive web applications with React, TypeScript, and Tailwind CSS for businesses, creators, and startups.
+               More Than Just a Developer — A Creative Problem Solver.
+
+                Hi, I'm Alisha! 👋
+
+                I'm a creative web developer and digital designer who loves turning ideas into meaningful digital experiences. From building responsive websites to creating eye-catching designs, I enjoy bringing creativity and technology together.
+
+                I believe great digital work isn't just about how it looks — it's about how it works, feels, and connects with people.
+
+                **My goal?** To turn your ideas into something people remember.
+
+                Let's create something amazing together!
+
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-[#1C1C1C] border border-white/10 space-y-3">
@@ -519,7 +535,107 @@ export default function App() {
               <p className="text-sm text-white font-medium">Master of Computer Applications (MCA)</p>
             </div>
           </div>
-        </section>
+        </section> */}
+        
+
+{/* About */}
+<section
+  id="about"
+  className="py-14 px-4 sm:px-6 max-w-5xl mx-auto border-t border-white/10"
+>
+  <SectionHeader
+    eyebrow="About Me"
+    title="Get to Know Me"
+  />
+
+  <div className="grid md:grid-cols-2 gap-4">
+
+    {/* About Card */}
+    <div className="p-5 sm:p-6 rounded-xl bg-[#1C1C1C] border border-white/10 hover:border-[#E8B84A]/40 transition-all duration-300 space-y-3">
+
+      <p className="text-xs uppercase tracking-widest text-[#E8B84A] font-semibold">
+        Creative Mind. Technical Skills.
+      </p>
+
+      <h3 className="text-lg sm:text-xl font-bold text-white leading-snug">
+        More Than a Developer,
+        <span className="text-[#E8B84A]"> A Problem Solver.</span>
+      </h3>
+
+      <p className="text-sm text-white font-medium">
+        Hi, I'm Alisha! ✨
+      </p>
+
+      <p className="text-xs sm:text-sm text-[#A1A1AA] leading-6">
+        I'm a creative web developer and digital designer who loves
+        turning ideas into meaningful digital experiences. I enjoy
+        combining creativity and technology to build responsive
+        websites and eye-catching designs.
+      </p>
+
+      <p className="text-xs sm:text-sm text-[#A1A1AA] leading-6">
+        For me, great digital work is not just about looks — it's
+        about functionality, simplicity and connection.
+      </p>
+
+      <div className="border-l-2 border-[#E8B84A] pl-3 py-1.5">
+        <p className="text-[10px] uppercase tracking-widest text-[#E8B84A] font-semibold">
+          My Goal
+        </p>
+        <p className="text-xs sm:text-sm text-white mt-1">
+          Turning ideas into digital experiences people remember.
+        </p>
+      </div>
+
+      <p className="text-xs sm:text-sm text-white font-medium">
+        Let's create something{" "}
+        <span className="text-[#E8B84A]">amazing together!</span>
+      </p>
+
+    </div>
+
+    {/* Education Card */}
+    <div className="p-5 sm:p-6 rounded-xl bg-[#1C1C1C] border border-white/10 hover:border-[#E8B84A]/40 transition-all duration-300">
+
+      <div className="flex items-center gap-2 mb-6">
+        <GraduationCap className="w-5 h-5 text-[#E8B84A]" />
+        <h3 className="text-lg font-semibold text-white">
+          Education
+        </h3>
+      </div>
+
+      <div className="space-y-6">
+
+        <div className="relative pl-5 border-l border-white/15">
+          <span className="absolute -left-[4px] top-1 w-2 h-2 rounded-full bg-[#E8B84A]" />
+          <p className="text-[10px] text-[#E8B84A] tracking-wider font-semibold mb-1">
+            UNDERGRADUATE
+          </p>
+          <h4 className="text-sm font-semibold text-white">
+            B.Sc. Mathematics
+          </h4>
+        </div>
+
+        <div className="relative pl-5 border-l border-white/15">
+          <span className="absolute -left-[4px] top-1 w-2 h-2 rounded-full bg-[#E8B84A]" />
+          <p className="text-[10px] text-[#E8B84A] tracking-wider font-semibold mb-1">
+            POSTGRADUATE
+          </p>
+          <h4 className="text-sm font-semibold text-white">
+            Master of Computer Applications
+          </h4>
+          <p className="text-xs text-[#A1A1AA] mt-1">
+            Dr. P. A. Inamdar University
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 
         {/* Skills */}
         <section id="skills" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
@@ -556,9 +672,9 @@ export default function App() {
         {/* Projects */}
         <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
           <SectionHeader
-            eyebrow="Website Showcase & Concepts"
+            eyebrow="Website Showcase"
             title="My Projects"
-            subtitle="Concept & demo previews across E-Commerce, Architecture, Beauty Parlour, and All Businesses & Startups."
+            subtitle="Concept previews across E-Commerce, Architecture, Beauty Parlour, and All Businesses & Startups."
           />
           <div className="grid md:grid-cols-2 gap-6">
             {PROJECTS.map((project) => (
@@ -576,7 +692,7 @@ export default function App() {
                 </div>
                 <div className="p-6 space-y-3">
                   <span className="text-[11px] font-semibold uppercase tracking-wider text-[#E8B84A]">
-                    {project.category} • Concept Demo
+                    {project.category} 
                   </span>
                   <h3 className="text-xl font-bold text-white">{project.title}</h3>
                   <p className="text-sm text-[#A1A1AA]">{project.summary}</p>
@@ -666,11 +782,11 @@ export default function App() {
         </section>
 
         {/* Reviews */}
-        <section id="reviews" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+        {/* <section id="reviews" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
           <SectionHeader
             eyebrow="Testimonials"
             title="Client Reviews"
-            subtitle="Editable sample placeholders — replace with verified client reviews as they are collected."
+            subtitle="Client reviews as they are collected."
           />
           <div className="grid md:grid-cols-3 gap-6">
             {SAMPLE_REVIEWS.map((review) => (
@@ -690,7 +806,7 @@ export default function App() {
               </div>
             ))}
           </div>
-        </section>
+        </section> */}
 
         {/* Contact */}
         <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto border-t border-white/10">
